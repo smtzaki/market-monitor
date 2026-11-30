@@ -1,13 +1,13 @@
 {
-  "computed_at": "2026-11-30T14:33:02.480194+00:00",
+  "computed_at": "2026-11-30T14:47:28.320686+00:00",
   "regime": {
     "classification": "bear",
-    "vix": 23.7,
-    "spy_5d_pct": 6.17,
-    "spy_20d_pct": -3.21,
+    "vix": 23.6,
+    "spy_5d_pct": 6.23,
+    "spy_20d_pct": -3.15,
     "spy_above_200d": false,
-    "spy_200d_ma": 7356.79,
-    "computed_at": "2026-11-30T14:30:32.939109+00:00"
+    "spy_200d_ma": 7356.81,
+    "computed_at": "2026-11-30T14:45:30.130942+00:00"
   },
   "policy": {
     "budget_cad": 150.0,
@@ -22,11 +22,11 @@
     "min_n_per_ticker": 3,
     "min_edge_score": 0.3
   },
-  "active_signals_seen": 66,
+  "active_signals_seen": 53,
   "locked_tickers": [],
   "budget_total_cad": 150.0,
-  "budget_deployed_cad": 84.61,
-  "budget_remaining_cad": 35.39,
+  "budget_deployed_cad": 81.89,
+  "budget_remaining_cad": 38.11,
   "recommendations": [
     {
       "ticker": "MU",
@@ -42,7 +42,7 @@
       "regime": "bear",
       "regime_fit": 1.0,
       "rationale": "per_ticker: n=3, hit=100%, avg=+7.66%, \u03c3=1.03 \u00b7 confidence=noise",
-      "current_price": 676.41,
+      "current_price": 687.31,
       "price_change_pct": null,
       "multiplier": null,
       "allocation": {
@@ -68,7 +68,7 @@
       "regime": "bear",
       "regime_fit": 1.0,
       "rationale": "per_ticker: n=10, hit=100%, avg=+0.67%, \u03c3=0.39 \u00b7 confidence=weak",
-      "current_price": 70.96,
+      "current_price": 71.06,
       "price_change_pct": null,
       "multiplier": null,
       "allocation": {
@@ -81,26 +81,26 @@
       "stop_loss_pct": -2.0
     },
     {
-      "ticker": "TD.TO",
+      "ticker": "ARM",
       "direction": "bullish",
-      "score": 0.324,
+      "score": 0.491,
       "actionable": true,
       "edge_source": "per_ticker",
-      "n": 7,
+      "n": 8,
       "hit_rate": 1.0,
-      "avg_return_pct": 0.708,
-      "std_pct": 0.656,
+      "avg_return_pct": 5.558,
+      "std_pct": 3.399,
       "confidence": "weak",
       "regime": "bear",
       "regime_fit": 1.0,
-      "rationale": "per_ticker: n=7, hit=100%, avg=+0.71%, \u03c3=0.66 \u00b7 confidence=weak",
-      "current_price": 167.02,
+      "rationale": "per_ticker: n=8, hit=100%, avg=+5.56%, \u03c3=3.40 \u00b7 confidence=weak",
+      "current_price": 174.29,
       "price_change_pct": null,
       "multiplier": null,
       "allocation": {
-        "allocation_pct": 0.297,
-        "allocation_cad": 14.96,
-        "sigma_60d": 1.111
+        "allocation_pct": 0.243,
+        "allocation_cad": 12.24,
+        "sigma_60d": 6.641
       },
       "target_exit_date_min": 3,
       "target_exit_date_max": 7,
