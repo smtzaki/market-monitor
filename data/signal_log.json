@@ -325919,6 +325919,71 @@
         "7d": null,
         "30d": null
       }
+    },
+    {
+      "id": "BNS.TO_volume_spike_20261202151627",
+      "ticker": "BNS.TO",
+      "signal_type": "volume_spike",
+      "fired_at": "2026-12-02T15:16:27.172606+00:00",
+      "entry_price": 119.23,
+      "regime": {
+        "classification": "neutral",
+        "vix": 19.06,
+        "spy_5d_pct": 2.88,
+        "spy_20d_pct": -2.12,
+        "spy_above_200d": true,
+        "spy_200d_ma": 7362.5,
+        "computed_at": "2026-12-02T15:15:31.921831+00:00"
+      },
+      "details": {
+        "signal_type": "volume_spike",
+        "ticker": "BNS.TO",
+        "multiplier": 2.91,
+        "today_volume": 1103280,
+        "projected_volume": 9263720,
+        "avg_volume_20d": 3178405,
+        "price_change_pct": 2.38,
+        "price_threshold_used": 1.62,
+        "price": 119.23,
+        "direction": "bullish"
+      },
+      "forward_returns": {
+        "1d": null,
+        "3d": null,
+        "7d": null,
+        "30d": null
+      }
+    },
+    {
+      "id": "BMO.TO_new_high_20261202151628",
+      "ticker": "BMO.TO",
+      "signal_type": "new_high",
+      "fired_at": "2026-12-02T15:16:28.982498+00:00",
+      "entry_price": 229.68,
+      "regime": {
+        "classification": "neutral",
+        "vix": 19.06,
+        "spy_5d_pct": 2.88,
+        "spy_20d_pct": -2.12,
+        "spy_above_200d": true,
+        "spy_200d_ma": 7362.5,
+        "computed_at": "2026-12-02T15:15:31.921831+00:00"
+      },
+      "details": {
+        "signal_type": "new_high",
+        "ticker": "BMO.TO",
+        "price": 229.68,
+        "high_52w": 230.91,
+        "pct_from_high": -0.53,
+        "volume_ratio": 1.62,
+        "direction": "bullish"
+      },
+      "forward_returns": {
+        "1d": null,
+        "3d": null,
+        "7d": null,
+        "30d": null
+      }
     }
   ]
 }
