@@ -1,13 +1,13 @@
 {
-  "computed_at": "2026-12-02T20:16:54.188393+00:00",
+  "computed_at": "2026-12-02T20:32:18.050978+00:00",
   "regime": {
     "classification": "neutral",
-    "vix": 18.4,
-    "spy_5d_pct": 3.04,
-    "spy_20d_pct": -1.97,
+    "vix": 18.38,
+    "spy_5d_pct": 3.01,
+    "spy_20d_pct": -1.99,
     "spy_above_200d": true,
     "spy_200d_ma": 7362.55,
-    "computed_at": "2026-12-02T20:15:35.511232+00:00"
+    "computed_at": "2026-12-02T20:30:33.930434+00:00"
   },
   "policy": {
     "budget_cad": 150.0,
@@ -25,9 +25,35 @@
   "active_signals_seen": 32,
   "locked_tickers": [],
   "budget_total_cad": 150.0,
-  "budget_deployed_cad": 30.41,
-  "budget_remaining_cad": 89.59,
+  "budget_deployed_cad": 63.54,
+  "budget_remaining_cad": 56.46,
   "recommendations": [
+    {
+      "ticker": "ZEB.TO",
+      "direction": "bullish",
+      "score": 0.566,
+      "actionable": true,
+      "edge_source": "per_ticker",
+      "n": 10,
+      "hit_rate": 1.0,
+      "avg_return_pct": 0.666,
+      "std_pct": 0.388,
+      "confidence": "weak",
+      "regime": "neutral",
+      "regime_fit": 1.1,
+      "rationale": "per_ticker: n=10, hit=100%, avg=+0.67%, \u03c3=0.39 \u00b7 confidence=weak \u00b7 regime confirms",
+      "current_price": 71.01,
+      "price_change_pct": null,
+      "multiplier": null,
+      "allocation": {
+        "allocation_pct": 0.37,
+        "allocation_cad": 44.38,
+        "sigma_60d": 1.054
+      },
+      "target_exit_date_min": 3,
+      "target_exit_date_max": 7,
+      "stop_loss_pct": -2.0
+    },
     {
       "ticker": "ARM",
       "direction": "bullish",
@@ -42,12 +68,12 @@
       "regime": "neutral",
       "regime_fit": 1.1,
       "rationale": "per_ticker: n=8, hit=100%, avg=+5.56%, \u03c3=3.40 \u00b7 confidence=weak \u00b7 regime confirms",
-      "current_price": 175.08,
+      "current_price": 174.91,
       "price_change_pct": null,
       "multiplier": null,
       "allocation": {
         "allocation_pct": 0.253,
-        "allocation_cad": 30.41,
+        "allocation_cad": 19.16,
         "sigma_60d": 6.641
       },
       "target_exit_date_min": 3,
