@@ -1,13 +1,13 @@
 {
-  "computed_at": "2026-12-03T14:32:32.873811+00:00",
+  "computed_at": "2026-12-03T14:47:21.196114+00:00",
   "regime": {
     "classification": "bear",
-    "vix": 20.05,
-    "spy_5d_pct": 2.3,
-    "spy_20d_pct": -4.43,
+    "vix": 20.15,
+    "spy_5d_pct": 2.41,
+    "spy_20d_pct": -4.33,
     "spy_above_200d": false,
-    "spy_200d_ma": 7364.8,
-    "computed_at": "2026-12-03T14:30:38.528190+00:00"
+    "spy_200d_ma": 7364.83,
+    "computed_at": "2026-12-03T14:45:25.462912+00:00"
   },
   "policy": {
     "budget_cad": 150.0,
@@ -22,7 +22,7 @@
     "min_n_per_ticker": 3,
     "min_edge_score": 0.3
   },
-  "active_signals_seen": 60,
+  "active_signals_seen": 50,
   "locked_tickers": [],
   "budget_total_cad": 150.0,
   "budget_deployed_cad": 93.22,
@@ -42,7 +42,7 @@
       "regime": "bear",
       "regime_fit": 1.0,
       "rationale": "per_ticker: n=3, hit=100%, avg=+7.66%, \u03c3=1.03 \u00b7 confidence=noise",
-      "current_price": 743.46,
+      "current_price": 739.9,
       "price_change_pct": null,
       "multiplier": null,
       "allocation": {
@@ -53,25 +53,6 @@
       "target_exit_date_min": 3,
       "target_exit_date_max": 7,
       "stop_loss_pct": -2.0
-    },
-    {
-      "ticker": "CRM",
-      "direction": "bearish",
-      "score": 0.541,
-      "actionable": false,
-      "edge_source": "per_ticker",
-      "n": 8,
-      "hit_rate": 1.0,
-      "avg_return_pct": -3.347,
-      "std_pct": 1.855,
-      "confidence": "weak",
-      "regime": "bear",
-      "regime_fit": 1.0,
-      "rationale": "per_ticker: n=8, hit=100%, avg=-3.35%, \u03c3=1.85 \u00b7 confidence=weak \u00b7 INFO ONLY \u2014 bearish signal, can't short in TFSA",
-      "current_price": 169.56,
-      "price_change_pct": -12.58,
-      "multiplier": 58.56,
-      "allocation": null
     },
     {
       "ticker": "ZEB.TO",
@@ -87,7 +68,7 @@
       "regime": "bear",
       "regime_fit": 1.0,
       "rationale": "per_ticker: n=10, hit=100%, avg=+0.67%, \u03c3=0.39 \u00b7 confidence=weak",
-      "current_price": 70.23,
+      "current_price": 70.72,
       "price_change_pct": null,
       "multiplier": null,
       "allocation": {
@@ -113,7 +94,7 @@
       "regime": "bear",
       "regime_fit": 1.0,
       "rationale": "per_ticker: n=8, hit=100%, avg=+5.56%, \u03c3=3.40 \u00b7 confidence=weak",
-      "current_price": 175.19,
+      "current_price": 178.06,
       "price_change_pct": null,
       "multiplier": null,
       "allocation": {
@@ -139,7 +120,7 @@
       "regime": "bear",
       "regime_fit": 1.0,
       "rationale": "per_ticker: n=7, hit=100%, avg=+0.71%, \u03c3=0.66 \u00b7 confidence=weak",
-      "current_price": 161.61,
+      "current_price": 160.83,
       "price_change_pct": null,
       "multiplier": null,
       "allocation": {
