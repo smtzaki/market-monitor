@@ -329542,6 +329542,71 @@
         "7d": null,
         "30d": null
       }
+    },
+    {
+      "id": "PANW_volume_spike_20261203154456",
+      "ticker": "PANW",
+      "signal_type": "volume_spike",
+      "fired_at": "2026-12-03T15:44:56.598183+00:00",
+      "entry_price": 472.32,
+      "regime": {
+        "classification": "neutral",
+        "vix": 19.39,
+        "spy_5d_pct": 2.66,
+        "spy_20d_pct": -4.09,
+        "spy_above_200d": true,
+        "spy_200d_ma": 7364.92,
+        "computed_at": "2026-12-03T15:44:45.109552+00:00"
+      },
+      "details": {
+        "signal_type": "volume_spike",
+        "ticker": "PANW",
+        "multiplier": 4.65,
+        "today_volume": 7487479,
+        "projected_volume": 38967213,
+        "avg_volume_20d": 8388790,
+        "price_change_pct": 5.85,
+        "price_threshold_used": 5.05,
+        "price": 472.32,
+        "direction": "bullish"
+      },
+      "forward_returns": {
+        "1d": null,
+        "3d": null,
+        "7d": null,
+        "30d": null
+      }
+    },
+    {
+      "id": "SHOP.TO_momentum_20261203154543",
+      "ticker": "SHOP.TO",
+      "signal_type": "momentum",
+      "fired_at": "2026-12-03T15:45:43.146629+00:00",
+      "entry_price": 199.77,
+      "regime": {
+        "classification": "neutral",
+        "vix": 19.39,
+        "spy_5d_pct": 2.66,
+        "spy_20d_pct": -4.09,
+        "spy_above_200d": true,
+        "spy_200d_ma": 7364.92,
+        "computed_at": "2026-12-03T15:44:45.109552+00:00"
+      },
+      "details": {
+        "signal_type": "momentum",
+        "ticker": "SHOP.TO",
+        "price": 199.77,
+        "pct_5d": 3.25,
+        "pct_above_200d": 4.17,
+        "today_pct": 0.01,
+        "direction": "bullish"
+      },
+      "forward_returns": {
+        "1d": null,
+        "3d": null,
+        "7d": null,
+        "30d": null
+      }
     }
   ]
 }
