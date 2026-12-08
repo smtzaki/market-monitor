@@ -337374,6 +337374,71 @@
         "7d": null,
         "30d": null
       }
+    },
+    {
+      "id": "DDOG_volume_spike_20261208150052",
+      "ticker": "DDOG",
+      "signal_type": "volume_spike",
+      "fired_at": "2026-12-08T15:00:52.947360+00:00",
+      "entry_price": 192.98,
+      "regime": {
+        "classification": "bear",
+        "vix": 22.07,
+        "spy_5d_pct": -2.14,
+        "spy_20d_pct": -4.03,
+        "spy_above_200d": false,
+        "spy_200d_ma": 7370.87,
+        "computed_at": "2026-12-08T15:00:41.303300+00:00"
+      },
+      "details": {
+        "signal_type": "volume_spike",
+        "ticker": "DDOG",
+        "multiplier": 3.03,
+        "today_volume": 1146783,
+        "projected_volume": 14484938,
+        "avg_volume_20d": 4774100,
+        "price_change_pct": 9.9,
+        "price_threshold_used": 8.17,
+        "price": 192.98,
+        "direction": "bullish"
+      },
+      "forward_returns": {
+        "1d": null,
+        "3d": null,
+        "7d": null,
+        "30d": null
+      }
+    },
+    {
+      "id": "KXS.TO_momentum_20261208150135",
+      "ticker": "KXS.TO",
+      "signal_type": "momentum",
+      "fired_at": "2026-12-08T15:01:35.748858+00:00",
+      "entry_price": 245.64,
+      "regime": {
+        "classification": "bear",
+        "vix": 22.07,
+        "spy_5d_pct": -2.14,
+        "spy_20d_pct": -4.03,
+        "spy_above_200d": false,
+        "spy_200d_ma": 7370.87,
+        "computed_at": "2026-12-08T15:00:41.303300+00:00"
+      },
+      "details": {
+        "signal_type": "momentum",
+        "ticker": "KXS.TO",
+        "price": 245.64,
+        "pct_5d": 3.34,
+        "pct_above_200d": 53.89,
+        "today_pct": 1.27,
+        "direction": "bullish"
+      },
+      "forward_returns": {
+        "1d": null,
+        "3d": null,
+        "7d": null,
+        "30d": null
+      }
     }
   ]
 }
