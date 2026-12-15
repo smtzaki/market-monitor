@@ -1,13 +1,13 @@
 {
-  "computed_at": "2026-12-15T20:47:00.668554+00:00",
+  "computed_at": "2026-12-15T21:00:36.962241+00:00",
   "regime": {
     "classification": "bear",
     "vix": 24.49,
-    "spy_5d_pct": -4.45,
-    "spy_20d_pct": -6.51,
+    "spy_5d_pct": -5.01,
+    "spy_20d_pct": -7.05,
     "spy_above_200d": false,
-    "spy_200d_ma": 7374.84,
-    "computed_at": "2026-12-15T20:45:33.850944+00:00"
+    "spy_200d_ma": 7374.64,
+    "computed_at": "2026-12-15T21:00:31.047573+00:00"
   },
   "policy": {
     "budget_cad": 150.0,
@@ -22,37 +22,10 @@
     "min_n_per_ticker": 3,
     "min_edge_score": 0.3
   },
-  "active_signals_seen": 7,
+  "active_signals_seen": 0,
   "locked_tickers": [],
   "budget_total_cad": 150.0,
-  "budget_deployed_cad": 42.0,
-  "budget_remaining_cad": 78.0,
-  "recommendations": [
-    {
-      "ticker": "MU",
-      "direction": "bullish",
-      "score": 1.0,
-      "actionable": true,
-      "edge_source": "per_ticker",
-      "n": 3,
-      "hit_rate": 1.0,
-      "avg_return_pct": 7.656,
-      "std_pct": 1.027,
-      "confidence": "noise",
-      "regime": "bear",
-      "regime_fit": 1.0,
-      "rationale": "per_ticker: n=3, hit=100%, avg=+7.66%, \u03c3=1.03 \u00b7 confidence=noise",
-      "current_price": 755.82,
-      "price_change_pct": null,
-      "multiplier": null,
-      "allocation": {
-        "allocation_pct": 0.35,
-        "allocation_cad": 42.0,
-        "sigma_60d": 5.873
-      },
-      "target_exit_date_min": 3,
-      "target_exit_date_max": 7,
-      "stop_loss_pct": -2.0
-    }
-  ]
+  "budget_deployed_cad": 0.0,
+  "budget_remaining_cad": 120.0,
+  "recommendations": []
 }
