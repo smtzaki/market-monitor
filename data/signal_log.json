@@ -344765,6 +344765,40 @@
         "7d": null,
         "30d": null
       }
+    },
+    {
+      "id": "PFE_volume_spike_20261215194606",
+      "ticker": "PFE",
+      "signal_type": "volume_spike",
+      "fired_at": "2026-12-15T19:46:06.803442+00:00",
+      "entry_price": 26.66,
+      "regime": {
+        "classification": "bear",
+        "vix": 24.53,
+        "spy_5d_pct": -4.31,
+        "spy_20d_pct": -6.37,
+        "spy_above_200d": false,
+        "spy_200d_ma": 7374.89,
+        "computed_at": "2026-12-15T19:45:25.112219+00:00"
+      },
+      "details": {
+        "signal_type": "volume_spike",
+        "ticker": "PFE",
+        "multiplier": 2.56,
+        "today_volume": 64365553,
+        "projected_volume": 79411102,
+        "avg_volume_20d": 31006270,
+        "price_change_pct": -2.33,
+        "price_threshold_used": 1.83,
+        "price": 26.66,
+        "direction": "bearish"
+      },
+      "forward_returns": {
+        "1d": null,
+        "3d": null,
+        "7d": null,
+        "30d": null
+      }
     }
   ]
 }
