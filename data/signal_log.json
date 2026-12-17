@@ -347776,6 +347776,71 @@
         "7d": null,
         "30d": null
       }
+    },
+    {
+      "id": "SNOW_momentum_20261217150051",
+      "ticker": "SNOW",
+      "signal_type": "momentum",
+      "fired_at": "2026-12-17T15:00:51.326626+00:00",
+      "entry_price": 288.11,
+      "regime": {
+        "classification": "neutral",
+        "vix": 21.63,
+        "spy_5d_pct": 0.95,
+        "spy_20d_pct": -2.87,
+        "spy_above_200d": false,
+        "spy_200d_ma": 7376.64,
+        "computed_at": "2026-12-17T15:00:37.800743+00:00"
+      },
+      "details": {
+        "signal_type": "momentum",
+        "ticker": "SNOW",
+        "price": 288.11,
+        "pct_5d": 3.12,
+        "pct_above_200d": 40.61,
+        "today_pct": 0.58,
+        "direction": "bullish"
+      },
+      "forward_returns": {
+        "1d": null,
+        "3d": null,
+        "7d": null,
+        "30d": null
+      }
+    },
+    {
+      "id": "QSR.TO_volume_spike_20261217150201",
+      "ticker": "QSR.TO",
+      "signal_type": "volume_spike",
+      "fired_at": "2026-12-17T15:02:01.674831+00:00",
+      "entry_price": 112.95,
+      "regime": {
+        "classification": "neutral",
+        "vix": 21.63,
+        "spy_5d_pct": 0.95,
+        "spy_20d_pct": -2.87,
+        "spy_above_200d": false,
+        "spy_200d_ma": 7376.64,
+        "computed_at": "2026-12-17T15:00:37.800743+00:00"
+      },
+      "details": {
+        "signal_type": "volume_spike",
+        "ticker": "QSR.TO",
+        "multiplier": 12.04,
+        "today_volume": 1369327,
+        "projected_volume": 16675836,
+        "avg_volume_20d": 1385125,
+        "price_change_pct": 2.6,
+        "price_threshold_used": 2.36,
+        "price": 112.95,
+        "direction": "bullish"
+      },
+      "forward_returns": {
+        "1d": null,
+        "3d": null,
+        "7d": null,
+        "30d": null
+      }
     }
   ]
 }
