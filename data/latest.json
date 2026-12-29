@@ -1,15 +1,15 @@
 {
-  "scanned_at": "2026-12-29T18:02:11.705548+00:00",
+  "scanned_at": "2026-12-29T18:16:52.900624+00:00",
   "market_open": true,
-  "usdcad_rate": 1.4398,
+  "usdcad_rate": 1.4402,
   "regime": {
     "classification": "neutral",
-    "vix": 15.81,
-    "spy_5d_pct": 0.56,
-    "spy_20d_pct": 0.62,
+    "vix": 15.73,
+    "spy_5d_pct": 0.53,
+    "spy_20d_pct": 0.59,
     "spy_above_200d": false,
-    "spy_200d_ma": 7398.85,
-    "computed_at": "2026-12-29T18:00:56.539804+00:00"
+    "spy_200d_ma": 7398.84,
+    "computed_at": "2026-12-29T18:15:35.515566+00:00"
   },
   "tiles": {
     "indexes": [
@@ -17,25 +17,25 @@
         "ticker": "^GSPTSE",
         "name": "TSX Composite",
         "currency": "CAD",
-        "price": 35461.35,
+        "price": 35461.9,
         "change_pct": 0.0,
-        "volume": 67072907
+        "volume": 69892761
       },
       {
         "ticker": "^GSPC",
         "name": "S&P 500",
         "currency": "USD",
-        "price": 7390.11,
-        "change_pct": -0.39,
-        "volume": 727333038
+        "price": 7388.25,
+        "change_pct": -0.41,
+        "volume": 763011327
       },
       {
         "ticker": "^NDX",
         "name": "Nasdaq 100",
         "currency": "USD",
-        "price": 27812.66,
-        "change_pct": -0.4,
-        "volume": 474055988
+        "price": 27791.16,
+        "change_pct": -0.48,
+        "volume": 495988250
       }
     ],
     "stocks": [
@@ -43,130 +43,139 @@
         "ticker": "NVDA",
         "name": "NVIDIA",
         "currency": "USD",
-        "price": 140.3,
-        "change_pct": -1.09,
-        "volume": 79721325
+        "price": 140.03,
+        "change_pct": -1.28,
+        "volume": 82979274
       },
       {
         "ticker": "AAPL",
         "name": "Apple",
         "currency": "USD",
-        "price": 342.61,
-        "change_pct": -0.34,
-        "volume": 8762585
+        "price": 343.09,
+        "change_pct": -0.19,
+        "volume": 9102408
       },
       {
         "ticker": "MSFT",
         "name": "Microsoft",
         "currency": "USD",
-        "price": 460.11,
-        "change_pct": -0.78,
-        "volume": 5093649
+        "price": 459.89,
+        "change_pct": -0.83,
+        "volume": 5278431
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
         "currency": "USD",
-        "price": 286.27,
-        "change_pct": -1.34,
-        "volume": 10748765
+        "price": 286.06,
+        "change_pct": -1.41,
+        "volume": 11134135
       },
       {
         "ticker": "TSLA",
         "name": "Tesla",
         "currency": "USD",
-        "price": 385.09,
-        "change_pct": -0.19,
-        "volume": 8958959
+        "price": 384.65,
+        "change_pct": -0.31,
+        "volume": 9248128
       },
       {
         "ticker": "AMD",
         "name": "AMD",
         "currency": "USD",
-        "price": 479.73,
-        "change_pct": -0.91,
-        "volume": 5685444
+        "price": 478.71,
+        "change_pct": -1.12,
+        "volume": 5914039
       },
       {
         "ticker": "SHOP.TO",
         "name": "Shopify",
         "currency": "CAD",
-        "price": 253.36,
-        "change_pct": -1.75,
-        "volume": 246027
+        "price": 253.32,
+        "change_pct": -1.77,
+        "volume": 250116
       },
       {
         "ticker": "RY.TO",
         "name": "Royal Bank of Canada",
         "currency": "CAD",
-        "price": 263.84,
-        "change_pct": 0.55,
-        "volume": 503154
+        "price": 263.79,
+        "change_pct": 0.53,
+        "volume": 512909
       }
     ]
   },
   "active_signals": [
     {
       "signal_type": "momentum",
+      "ticker": "PANW",
+      "price": 508.37,
+      "pct_5d": 3.06,
+      "pct_above_200d": 163.5,
+      "today_pct": 1.08,
+      "direction": "bullish"
+    },
+    {
+      "signal_type": "momentum",
       "ticker": "V",
-      "price": 446.41,
-      "pct_5d": 3.17,
-      "pct_above_200d": 35.8,
-      "today_pct": -0.1,
+      "price": 446.29,
+      "pct_5d": 3.14,
+      "pct_above_200d": 35.76,
+      "today_pct": -0.13,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "MA",
-      "price": 683.0,
-      "pct_5d": 3.64,
-      "pct_above_200d": 27.17,
-      "today_pct": -0.06,
+      "price": 683.07,
+      "pct_5d": 3.65,
+      "pct_above_200d": 27.18,
+      "today_pct": -0.05,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "DIS",
-      "price": 135.22,
-      "pct_5d": 3.43,
-      "pct_above_200d": 25.86,
-      "today_pct": 0.12,
-      "direction": "bullish"
-    },
-    {
-      "signal_type": "momentum",
-      "ticker": "SBUX",
-      "price": 107.97,
-      "pct_5d": 4.38,
-      "pct_above_200d": 19.38,
+      "price": 135.19,
+      "pct_5d": 3.41,
+      "pct_above_200d": 25.84,
       "today_pct": 0.1,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
+      "ticker": "SBUX",
+      "price": 107.9,
+      "pct_5d": 4.32,
+      "pct_above_200d": 19.3,
+      "today_pct": 0.03,
+      "direction": "bullish"
+    },
+    {
+      "signal_type": "momentum",
       "ticker": "XOM",
-      "price": 163.15,
-      "pct_5d": 4.65,
-      "pct_above_200d": 23.73,
-      "today_pct": 0.7,
+      "price": 163.08,
+      "pct_5d": 4.61,
+      "pct_above_200d": 23.68,
+      "today_pct": 0.65,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "CVX",
-      "price": 215.12,
-      "pct_5d": 5.3,
-      "pct_above_200d": 27.94,
-      "today_pct": 0.55,
+      "price": 215.0,
+      "pct_5d": 5.24,
+      "pct_above_200d": 27.87,
+      "today_pct": 0.49,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "COP",
-      "price": 139.6,
-      "pct_5d": 5.46,
-      "pct_above_200d": 35.26,
-      "today_pct": 0.91,
+      "price": 139.42,
+      "pct_5d": 5.33,
+      "pct_above_200d": 35.09,
+      "today_pct": 0.79,
       "direction": "bullish"
     },
     {
@@ -180,101 +189,110 @@
     },
     {
       "signal_type": "momentum",
+      "ticker": "SU.TO",
+      "price": 99.9,
+      "pct_5d": 4.95,
+      "pct_above_200d": 42.07,
+      "today_pct": 1.94,
+      "direction": "bullish"
+    },
+    {
+      "signal_type": "momentum",
       "ticker": "ENB.TO",
-      "price": 71.38,
-      "pct_5d": 4.16,
-      "pct_above_200d": 4.66,
-      "today_pct": 0.8,
+      "price": 71.36,
+      "pct_5d": 4.13,
+      "pct_above_200d": 4.63,
+      "today_pct": 0.78,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "TRP.TO",
-      "price": 99.38,
-      "pct_5d": 3.43,
-      "pct_above_200d": 25.24,
-      "today_pct": 0.75,
+      "price": 99.33,
+      "pct_5d": 3.39,
+      "pct_above_200d": 25.19,
+      "today_pct": 0.7,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "SHOP.TO",
-      "price": 253.36,
-      "pct_5d": 6.0,
-      "pct_above_200d": 32.12,
-      "today_pct": 0.94,
+      "price": 253.31,
+      "pct_5d": 5.98,
+      "pct_above_200d": 32.09,
+      "today_pct": 0.92,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "RCI-B.TO",
-      "price": 55.96,
-      "pct_5d": 4.1,
-      "pct_above_200d": 10.48,
-      "today_pct": 0.84,
+      "price": 55.97,
+      "pct_5d": 4.12,
+      "pct_above_200d": 10.5,
+      "today_pct": 0.86,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "CNR.TO",
-      "price": 178.45,
-      "pct_5d": 4.13,
-      "pct_above_200d": 27.42,
-      "today_pct": 0.51,
+      "price": 178.52,
+      "pct_5d": 4.17,
+      "pct_above_200d": 27.47,
+      "today_pct": 0.55,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "CP.TO",
-      "price": 133.95,
-      "pct_5d": 4.91,
-      "pct_above_200d": 24.29,
-      "today_pct": 0.24,
+      "price": 134.02,
+      "pct_5d": 4.97,
+      "pct_above_200d": 24.35,
+      "today_pct": 0.29,
       "direction": "bullish"
     },
     {
       "signal_type": "new_high",
       "ticker": "CP.TO",
-      "price": 133.95,
+      "price": 134.02,
       "high_52w": 126.24,
-      "pct_from_high": 6.11,
-      "volume_ratio": 0.85,
+      "pct_from_high": 6.16,
+      "volume_ratio": 0.82,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "WCN.TO",
-      "price": 253.06,
-      "pct_5d": 3.24,
-      "pct_above_200d": 9.47,
-      "today_pct": 0.79,
+      "price": 253.0,
+      "pct_5d": 3.22,
+      "pct_above_200d": 9.45,
+      "today_pct": 0.76,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "L.TO",
-      "price": 71.71,
-      "pct_5d": 3.97,
-      "pct_above_200d": 18.22,
-      "today_pct": 0.8,
+      "price": 71.75,
+      "pct_5d": 4.03,
+      "pct_above_200d": 18.29,
+      "today_pct": 0.86,
       "direction": "bullish"
     },
     {
       "signal_type": "momentum",
       "ticker": "ATD.TO",
-      "price": 88.86,
-      "pct_5d": 3.23,
-      "pct_above_200d": 17.34,
-      "today_pct": 0.76,
+      "price": 88.93,
+      "pct_5d": 3.31,
+      "pct_above_200d": 17.44,
+      "today_pct": 0.84,
       "direction": "bullish"
     },
     {
       "signal_type": "new_high",
       "ticker": "QSR.TO",
-      "price": 114.61,
+      "price": 114.62,
       "high_52w": 111.25,
-      "pct_from_high": 3.02,
-      "volume_ratio": 2.09,
+      "pct_from_high": 3.03,
+      "volume_ratio": 1.96,
       "direction": "bullish"
     },
     {
@@ -282,26 +300,26 @@
       "ticker": "XEQT.TO",
       "price": 44.74,
       "high_52w": 45.06,
-      "pct_from_high": -0.71,
-      "volume_ratio": 1.86,
+      "pct_from_high": -0.7,
+      "volume_ratio": 1.76,
       "direction": "bullish"
     },
     {
       "signal_type": "new_high",
       "ticker": "VEQT.TO",
-      "price": 60.83,
+      "price": 60.84,
       "high_52w": 60.92,
-      "pct_from_high": -0.15,
-      "volume_ratio": 1.27,
+      "pct_from_high": -0.13,
+      "volume_ratio": 1.25,
       "direction": "bullish"
     },
     {
       "signal_type": "new_high",
       "ticker": "VFV.TO",
-      "price": 189.01,
+      "price": 189.07,
       "high_52w": 187.31,
-      "pct_from_high": 0.91,
-      "volume_ratio": 1.06,
+      "pct_from_high": 0.94,
+      "volume_ratio": 1.02,
       "direction": "bullish"
     },
     {
@@ -310,7 +328,7 @@
       "price": 66.0,
       "high_52w": 65.36,
       "pct_from_high": 0.98,
-      "volume_ratio": 1.15,
+      "volume_ratio": 1.08,
       "direction": "bullish"
     }
   ]
